@@ -1,15 +1,6 @@
-# UI_Katalog_il
 # Flutter Product Catalog UI
 
-UI katalog produk menggunakan Flutter berdasarkan desain referensi tugas.
-
-## Widgets Used
-
-* Column
-* Row
-* ListView
-* GridView
-* Image.asset
+UI katalog produk menggunakan Flutter.
 
 ## Features
 
@@ -20,15 +11,10 @@ UI katalog produk menggunakan Flutter berdasarkan desain referensi tugas.
 
 ## Screenshot
 
-### Home Page
-
-![Home](assets/home.png)
-
-### Detail Page
-
-![Detail](assets/detail.png)
+| Home Page                 | Detail Page                 |
+| ------------------------- | --------------------------- |
+| ![](assets/home.png) | ![](assets/detail.png) |
 
 ## Author
 
-Sherline
-
+Nama Kamu
